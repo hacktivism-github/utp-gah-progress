@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graduation Progress Dashboard — Universidade Técnica do Porto</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div class="header-info">
+          <h1 id="student-name">Graduation Progress</h1>
+          <div id="programme-name" class="programme-subtitle">Loading...</div>
+          <div class="student-meta">
+            <span><strong>Institution:</strong> <span id="institution-name">-</span></span>
+            <span><strong>Scale:</strong> <span id="grade-scale">-</span></span>
+            <span><strong>Start:</strong> <span id="start-date">-</span></span>
+          </div>
+        </div>
+        <img
+          src="assets/img/utporto_logo.png"
+          alt="Universidade Técnica do Porto logo"
+          class="institution-logo"
+          onerror="this.style.display='none';"
+        >
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+    </header>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>ECTS Earned / RPL</h3>
+        <div class="value" id="earned-credits">0 / 180</div>
+      </div>
+      <div class="stat-card">
+        <h3>Modules In Progress</h3>
+        <div class="value" id="active-modules">0</div>
+      </div>
+      <div class="stat-card">
+        <h3>Modules Completed</h3>
+        <div class="value" id="completed-modules">0 / 38</div>
+      </div>
+    </div>
+
+    <div class="section-header">
+      <h2>Plano de Estudos &amp; Requirements</h2>
+      <div class="controls-bar">
+        <div class="filter-group" id="status-filters">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="passed">Passed / RPL</button>
+          <button type="button" class="filter-btn" data-filter="inprogress">In Progress</button>
+          <button type="button" class="filter-btn" data-filter="failed">Failed</button>
+          <button type="button" class="filter-btn" data-filter="notstarted">Not Started</button>
+        </div>
+        <button type="button" class="filter-btn toggle-all-btn" id="toggle-all-btn">Expand All</button>
+      </div>
+    </div>
+
+    <div class="level-list" id="module-container"></div>
+  </div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
